@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.invoicematrix/invoicematrix-mcp",
+  "title": "InvoiceMatrix",
+  "description": "Issue and manage invoices from Claude, ChatGPT, Gemini, Cursor and other AI assistants.",
+  "version": "1.0.0",
+  "websiteUrl": "https://invoicematrix.com",
+  "repository": {
+    "url": "https://github.com/invoicematrix/invoicematrix-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://invoicematrix.com/mcp"
+    }
+  ]
+}
